@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: FinSight
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 25MB
+      max-request-size: 25MB
+
+ollama:
+  base-url: http://localhost:11434
+  chat-model: gemma3:4b
+  embedding-model: nomic-embed-text
